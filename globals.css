@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+:root{--accent:#00eaff;--accent-2:#00ffd0;--muted:rgba(224,224,255,.9);--bg-tint-1:rgba(0,255,230,.08);--bg-tint-2:rgba(0,220,255,.04)}
+html,body{height:100%}
+body{margin:0;font-family:'Poppins',sans-serif;font-size:16px;background-color:#071018;background-image:url('circuit-bg.jpg');background-position:center;background-size:cover;background-repeat:no-repeat;background-attachment:fixed;color:#e0e0ff;scroll-behavior:smooth;position:relative;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+@media (max-width:900px){ body{ background-attachment:scroll; } }
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(0,0,0,.12)),radial-gradient(800px 400px at 18% 18%,var(--bg-tint-1),transparent 40%),radial-gradient(600px 300px at 82% 72%,var(--bg-tint-2),transparent 40%);mix-blend-mode:screen;z-index:-1}
+html{filter:brightness(1.08) contrast(1.03)}
+.neon{color:#00ffd0cf;text-shadow:0 0 10px #00ffff,0 0 20px #00ffff}
+.svg-icon{width:22px;height:22px;display:inline-block;vertical-align:middle}
+.icon{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;color:#00ffee;background:rgba(255,255,255,.06);border:1px solid rgba(0,255,255,.18);backdrop-filter:blur(6px);transition:transform .18s ease,box-shadow .18s ease,color .18s ease,background .18s ease}
+.icon:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,255,220,.08);color:#00ffff}
+.glass{background:rgba(255,255,255,.10);backdrop-filter:blur(12px) saturate(110%);border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 36px rgba(0,200,220,.06);color:#e9f6f8}
+section h2{text-align:center;margin:0 0 24px;font-size:clamp(1.4rem,3.2vw,2rem);font-weight:700;color:#eaf4ff;letter-spacing:.2px}
+section{text-align:center}
+.about .features,.workflow .steps,.analytics .dashboard-preview,.pricing .pricing-cards{display:flex;justify-content:center;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.card,.step,.pricing-card,.dashboard-preview{margin:0}
+@media (max-width:640px){section h2{margin-bottom:18px}.about .features,.workflow .steps,.pricing .pricing-cards{gap:16px}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+p,li,a{color:rgba(224,224,255,.95)}
